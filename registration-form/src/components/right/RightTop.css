@@ -1,0 +1,60 @@
+                    .panel-right > div { width: 100%; max-width: 460px; }
+
+                    .panel-right > div > p {
+                        font-family: var(--display);
+                        font-weight: 700;
+                        font-size: 1.9rem;
+                        letter-spacing: -0.015em;
+                        margin: 0 0 28px;
+                    }
+
+                    .panel-right form {
+                        display: grid;
+                        grid-template-columns: 1fr 1fr;
+                        gap: 20px 16px;
+                    }
+                    .panel-right form > div { display: grid; gap: 7px; }
+                    .panel-right form > div:nth-child(n+3),
+                    .panel-right form > button { grid-column: 1 / -1; }
+
+                    .panel-right label { font-size: .9rem; font-weight: 600; }
+
+                    .panel-right input {
+                        font: inherit;
+                        width: 100%;
+                        padding: 12px 14px;
+                        background: #fff;
+                        color: var(--ink);
+                        border: 1px solid var(--line);
+                        border-radius: var(--radius);
+                        transition: border-color .15s, box-shadow .15s;
+                    }
+                    .panel-right input::placeholder { color: #93a3ab; }
+                    .panel-right input:hover { border-color: #aebcc3; }
+                    .panel-right input:focus-visible {
+                        outline: none;
+                        border-color: var(--petrol);
+                        box-shadow: 0 0 0 3px rgba(242, 181, 68, .55);
+                    }
+                    .panel-right input:user-invalid { border-color: var(--danger); }
+
+                    .panel-right button {
+                        font: inherit;
+                        font-weight: 600;
+                        margin-top: 6px;
+                        padding: 14px 20px;
+                        border: 0;
+                        border-radius: var(--radius);
+                        background: var(--petrol);
+                        color: #fff;
+                        cursor: pointer;
+                        transition: background .15s, transform .1s;
+                    }
+                    .panel-right button:hover { background: var(--petrol-soft); }
+                    .panel-right button:active { transform: translateY(1px); }
+                    .panel-right button:focus-visible { outline: 3px solid var(--amber); outline-offset: 2px; }
+
+                    @media (max-width: 480px) {
+                        .panel-right form { grid-template-columns: 1fr; }
+                    }
+

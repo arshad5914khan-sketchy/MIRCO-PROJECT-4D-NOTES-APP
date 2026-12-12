@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration form</title>
+    <style>
+        /* General styling */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0f172a;
+            color: white;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 30px 15px;
+        }
+
+        /* Form container */
+        form {
+            background: #1e293b;
+            width: 100%;
+            max-width: 500px;
+            padding: 35px;
+            border-radius: 15px;
+            box-shadow: 0 10px 35px rgba(0, 0, 0, 0.4);
+        }
+
+        /* Form sections */
+        form div {
+            margin-bottom: 12px;
+        }
+
+        /* Labels */
+        label {
+            display: inline-block;
+            margin-bottom: 8px;
+            font-size: 14px;
+            font-weight: bold;
+            color: #cbd5e1;
+        }
+
+        /* Text inputs and dropdown */
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"],
+        input[type="date"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #475569;
+            border-radius: 8px;
+            background: #0f172a;
+            color: white;
+            font-size: 14px;
+            outline: none;
+            transition: 0.3s;
+        }
+
+        /* Focus effect */
+        input:focus,
+        select:focus,
+        textarea:focus {
+            border-color: #818cf8;
+            box-shadow: 0 0 5px rgba(129, 140, 248, 0.5);
+        }
+
+        /* Placeholder */
+        input::placeholder,
+        textarea::placeholder {
+            color: #94a3b8;
+        }
+
+        /* Mode section */
+        form p {
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: #cbd5e1;
+        }
+
+        input[type="radio"],
+        input[type="checkbox"] {
+            accent-color: #818cf8;
+            margin-right: 5px;
+        }
+
+        input[type="radio"] + label {
+            margin-right: 15px;
+            font-weight: normal;
+        }
+
+        /* File input */
+        input[type="file"] {
+            width: 100%;
+            color: #cbd5e1;
+        }
+
+        /* Textarea */
+        textarea {
+            resize: vertical;
+        }
+
+        /* Buttons */
+        button,
+        input[type="reset"] {
+            padding: 12px 22px;
+            border: none;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        /* Submit button */
+        button {
+            background: #6366f1;
+            color: white;
+            margin-right: 10px;
+        }
+
+        button:hover {
+            background: #4f46e5;
+        }
+
+        /* Reset button */
+        input[type="reset"] {
+            background: #475569;
+            color: white;
+        }
+
+        input[type="reset"]:hover {
+            background: #334155;
+        }
+
+        /* Responsive design */
+        @media (max-width: 500px) {
+            form {
+                padding: 22px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <form action="action_php.php" method="POST" >
+        <div>
+            <label for="name">Full name</label>
+            <input type="text" placeholder = "Enter your name" id = "name">
+        </div>
+        <br>
+        <div>
+            <label for="email">Email</label>
+            <input type="email" placeholder = "Enter Email Address" id = "email">
+        </div>
+        <br>
+        <div>
+            <label for="phone">Phone</label>
+            <input type="tel" placeholder = "+91" id = "phone">
+        </div>
+        <br>
+        <div>
+            <label for="date">Date of Birth</label>
+            <input type="date" id = "date">
+        </div>
+        <br>
+        <div>
+            <p>Mode</p>
+            <input type="radio" name = "options">
+            <label for="online">Online</label>
+            <input type="radio" name = "options">
+            <label for="classroom">Classroom</label>
+        </div>
+        <br>
+        <div>
+            <label for="course">Course</label>
+            <select name="course" id="course">
+                <option value="select">Select</option>
+                <option value="electronics">Electronics</option>
+                <option value="computer-science">Computer Science</option>
+                <option value="electrical">Electrical</option>
+            </select>
+        </div>
+        <br>
+        <div>
+            <label for="resume">Resume</label>
+            <input type="file" id = "resume">
+        </div>
+        <br>
+        <div>
+            <label for="comments">Comments</label>
+            <textarea name="comments" id="comments" placeholder = "comment on why you want this course" rows = 4 cols = 40></textarea>
+        </div>
+        <br>
+        <div>        
+            <input type="checkbox">
+            <label for="check">I agree to this terms and conditions</label>
+        </div>
+        <div>
+            <button>Submit</button>
+            <input type="reset">
+        </div>
+    </form>
+</body>
+</html>
